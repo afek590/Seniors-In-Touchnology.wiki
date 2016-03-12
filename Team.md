@@ -2,11 +2,11 @@
 
 ## Team Members
 
-[Afek Hazan](https://github.com/afek590)
-[Dorian Tsorfy](https://github.com/DorianTs)
-[Tal Cohen](https://github.com/Tal-C)
-[Matan Antebi](https://github.com/matanan)
-[Ori Amir](https://github.com/OriAmir)
+* [Afek Hazan](https://github.com/afek590)
+* [Dorian Tsorfy](https://github.com/DorianTs)
+* [Tal Cohen](https://github.com/Tal-C)
+* [Matan Antebi](https://github.com/matanan)
+* [Ori Amir](https://github.com/OriAmir)
 
 ## Team Diversity
 We are 5 software enginner students, with different age range (20-27).
