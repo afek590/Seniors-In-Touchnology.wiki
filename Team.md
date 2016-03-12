@@ -12,4 +12,4 @@
 We are 5 software enginner students, with different age range (20-27).
 We are 4 males and 1 females which is highly rare to find.
 
-# We would like to hear as much comments and suggestions about our project from you. You can contact any of our team members by clicking any name above and mail us.
+### We would like to hear as much comments and suggestions about our project from you. You can contact any of our team members by clicking any name above and mail us.
