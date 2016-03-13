@@ -16,4 +16,4 @@ We are 4 males and 1 females which is highly rare to find.
 
 ***
 
-### We would like to hear as much comments and suggestions about our project from you. You can contact any of our team members via any of our mail adresses above, or [![Join the chat at https://gitter.im/robi-y/seproject-team-template](https://badges.gitter.im/robi-y/seproject-team-template.svg)](https://gitter.im/robi-y/seproject-team-template?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+### We would like to hear as much comments and suggestions about our project from you. You can contact any of our team members via any of our mail adresses above, or [![Join the chat at https://gitter.im/matanan/MACHSAVA-TOVA](https://badges.gitter.im/matanan/MACHSAVA-TOVA.svg)](https://gitter.im/matanan/MACHSAVA-TOVA?utm_source=share-link&utm_medium=link&utm_campaign=share-link)
