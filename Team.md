@@ -16,4 +16,4 @@ We are 4 males and 1 females which is highly rare to find.
 
 ***
 
-### We would like to hear as much comments and suggestions about our project from you. You can contact any of our team members via any of our mail adresses above.
+### We would like to hear as much comments and suggestions about our project from you. You can contact any of our team members via any of our mail adresses above, or [![Join the chat at https://gitter.im/robi-y/seproject-team-template](https://badges.gitter.im/robi-y/seproject-team-template.svg)](https://gitter.im/robi-y/seproject-team-template?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
