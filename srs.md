@@ -1,0 +1,1 @@
+[Software Requirements Specification](https://github.com/afek590/Machshava-Tova---SE-Project/blob/master/SRS.docx)
