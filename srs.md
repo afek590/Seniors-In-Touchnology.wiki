@@ -1,4 +1,4 @@
-[Software Requirements Specification](https://github.com/afek590/Machshava-Tova---SE-Project/blob/master/SRS.docx)
+[Software Requirements Specification](https://github.com/afek590/Seniors-In-Touchnology/blob/master/docs/SRS.docx)
 
 Visit our srs file to read all about project's requirements.
 
