@@ -21,7 +21,7 @@ These emails may contain - new training lessons, information for the association
 ## Risks Management: 
 
 | # |       Risk        | Severity |  Probability  | Response|
-|---|-------------------|----------|---------------|---------|
+|---|-------|----------|---------------|----------------------------|
 |1|Delay in finishing the project in time|Medium|Low| We will have to finish each task in time, therefore we will work as a team, help each other and make tests frequently|
 |2|Lack of experience on the programming language. Each member of us has to learn from the scratch the MEAN stack structure and use|High|Medium|Taking free courses from the Internet about the libraries, and get help from the crew|
 |3|The organization won't like the project|High|Low|On each week, we will present our progress to the organization and we will see if there is way to improve|
