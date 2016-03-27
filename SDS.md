@@ -22,5 +22,5 @@
 ## Related Documentation
 * [UML-diagram](link)
 * [User Manual] (https://github.com/afek590/Seniors-In-Touchnology/wiki/User-Manual)
-* [Risk Management] (https://github.com/afek590/Seniors-In-Touchnology/wiki/Inception---Planning#Risks-Management)
+* [Risk Management] (https://github.com/afek590/Seniors-In-Touchnology/wiki/Inception---Planning#risks-management)
 * [SDS Review Summary] (link)
