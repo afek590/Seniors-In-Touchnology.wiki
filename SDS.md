@@ -5,7 +5,7 @@
 
 ##Main Product Features & Capabilities
 1. Interface must be responsive and convenient to watch - will be achieved by angular.js
-2. Identification of a group member - will be achieved by Google accounts service
+2. Identification of a crew members - will be achieved by Google accounts service
 3. Creating the web pages patterns for the crew members so they can add content to the app
 4. Creating the web pages patterns for the registration forms
 5. Dealing with the form data details when form has been submitted - will be achieved by node.js
