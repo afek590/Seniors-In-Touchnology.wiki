@@ -1,1 +1,14 @@
-פה נכתוב כיצד משתמשים במוצר, מסכים עיקריים וכדו’. הערה: בשלב זה אפשר להשאיר עמוד זה ריק
+# User Manual
+##Main Points
+* [Getting Started](#getting-started)
+* [Management Panel](#management-panel)
+* [Event Manage](#event-manage)
+* [Troubleshooting](#troubleshooting)
+
+##Getting Started
+
+##Management Panel
+
+##Event Manage
+
+##Troubleshooting
