@@ -47,7 +47,7 @@
 ![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/uml/CRC.jpg)
 
 ##Persistence
-**The following data will be saved in our database using MongoDB: **
+**The following data will be saved in our database using MongoDB:**
 * All events and about it.
 * For each event, all the users which registered the event.
 * For each event, all the users which registered the event.
