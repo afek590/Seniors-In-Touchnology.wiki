@@ -17,3 +17,10 @@
 | Creation content by crew members           	| Using templates of pages creator                                                                          	|
 | Creation of registration forms for events  	| Using templates of registration forms creator                                                             	|
 | Export the data form the registration form 	| Saving the data from each registration form to the database.                                              	|
+
+
+## Related Documentation
+* [UML-diagram](link)
+* [User Manual] (line)
+* [Risk Management] (link)
+* [SDS Review Summary] (link)
