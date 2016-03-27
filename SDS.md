@@ -53,3 +53,5 @@
 * For each event, all the users which registered the event.
 
 ##Non-functional Requirements
+* **Performance** - measured parameters about software performance like storage, response time, etc.
+* **Quality** - testability, reliability, availability and usability.
