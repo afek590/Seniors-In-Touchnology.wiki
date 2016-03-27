@@ -55,3 +55,4 @@
 ##Non-functional Requirements
 * **Performance** - measured parameters about software performance like storage, response time, etc.
 * **Quality** - testability, reliability, availability and usability.
+* **Convenient Use** - The interface should be simple and convenient to use.
