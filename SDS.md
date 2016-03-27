@@ -59,10 +59,15 @@
 
 ##Test Plan
 * **Panel Management Access Test**
+
 The test will examine if unauthorized google acount can access the crew's panel management.
+
 We will create fictitious google acounts and try access with them to the panel.
 
 * **Loss Data Of Event Registration**
+
 The test will examine if the system can loose data of user who registered some event in the app.
+
 We will create a test event and register to the event by serval different users which we will write first.
+
 Then we will compare between the users we wrote and the users that added to the database.
