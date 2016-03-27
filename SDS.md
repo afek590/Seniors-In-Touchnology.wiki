@@ -21,6 +21,6 @@
 
 ## Related Documentation
 * [UML-diagram](link)
-* [User Manual] (line)
+* [User Manual] (https://github.com/afek590/Seniors-In-Touchnology/wiki/User-Manual)
 * [Risk Management] (link)
 * [SDS Review Summary] (link)
