@@ -45,3 +45,11 @@
 
 ###CRC Cards
 ![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/uml/CRC.jpg)
+
+##Persistence
+**The following data will be saved in our database using MongoDB :**
+1. The crew members' Google acounts.
+2. All events and about it.
+3. For each event, all the users which registered the event.
+
+##Non-functional Requirements
