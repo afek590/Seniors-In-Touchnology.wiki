@@ -20,9 +20,10 @@
 
 
 ## Related Documentation
-* [UML-diagram](https://github.com/afek590/Seniors-In-Touchnology/wiki/SDS#uml-diagrams)
+* [UML Diagrams](https://github.com/afek590/Seniors-In-Touchnology/wiki/SDS#uml-diagrams)
 * [User Manual] (https://github.com/afek590/Seniors-In-Touchnology/wiki/User-Manual)
 * [Risk Management] (https://github.com/afek590/Seniors-In-Touchnology/wiki/Inception---Planning#risks-management)
 * [SDS Review Summary] (link)
 
 # UML Diagrams
+
