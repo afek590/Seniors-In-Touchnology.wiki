@@ -34,7 +34,13 @@
 
 ###Sequence Diagrams
 ![add crew](https://github.com/afek590/Seniors-In-Touchnology/blob/master/uml/AddCrew.jpg)
+
+***
+
 ![Event](https://github.com/afek590/Seniors-In-Touchnology/blob/master/uml/Event.jpg)
+
+***
+
 ![Register to event](https://github.com/afek590/Seniors-In-Touchnology/blob/master/uml/RegisterToEvent.jpg)
 
 ###CRC Cards
