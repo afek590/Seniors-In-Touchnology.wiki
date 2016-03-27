@@ -4,7 +4,7 @@
 
 
 ##Main Product Features & Capabilities
-1. Interface must be responsive and convenient to watch - will be achieved by angular.jslll
+1. Interface must be responsive and convenient to watch - will be achieved by angular.js
 2. Identification of a group member - will be achieved by Google accounts service
 3. Creating the web pages patterns for the crew members so they can add content to the app
 4. Creating the web pages patterns for the registration forms
