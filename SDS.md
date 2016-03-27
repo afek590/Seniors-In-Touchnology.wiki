@@ -28,3 +28,5 @@
 # UML Diagrams
 ###Deployment Diagram
 ![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/uml/deployment.jpg)
+
+###Class Diagram
