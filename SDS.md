@@ -9,5 +9,11 @@
 
 ## Main Product Features & Capabilities
 
-|  *  |**Main Ability** | **Implementation** |
-| ----| |--------------- | ------------------ |
+| Main Ability                               	| Implementation                                                                                            	|
+|--------------------------------------------	|-----------------------------------------------------------------------------------------------------------	|
+| Web access product                         	| Using Microsoft Azure cloud service                                                                       	|
+| Convenient viewing data                    	| Using Angular JS, JavaScript and style utilities to display the contents to the users                     	|
+| Identification of a crew members           	| Using Google Acounts service to identify the crew members and allow them access to the 'Management Panel' 	|
+| Creation content by crew members           	| Using templates of pages creator                                                                          	|
+| Creation of registration forms for events  	| Using templates of registration forms creator                                                             	|
+| Export the data form the registration form 	| Saving the data from each registration form to the database.                                              	|
