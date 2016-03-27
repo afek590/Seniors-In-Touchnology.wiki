@@ -26,4 +26,5 @@
 * [SDS Review Summary] (link)
 
 # UML Diagrams
-
+###
+![Deployment Diagrams](https://github.com/afek590/Seniors-In-Touchnology/blob/master/uml/deployment.jpg)
