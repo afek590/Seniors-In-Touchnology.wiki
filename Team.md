@@ -10,7 +10,7 @@
 
 ## Team Diversity
 We are 5 software enginner students, with different age range (20-27).
-We are 4 males and 1 females which is highly rare to find.
+We are 4 males and 1 female which is highly rare to find.
 
 ***
 
