@@ -1,3 +1,14 @@
+# Iteration 0 - ZFR
+
+## Description
+This document defines the development method which required to the rest of the project.
+The next programs divides into iterations, this is the first iteration (iteration 0).
+In this iteration we will create the base for the rest of the project and for the next iterations.
+Iteration 0 also called Zero Feature Release because it focused in administrative and infrastructural organization without suppling the product's properties.
+
+
+## User Stories
+
 |     | Title           | Story                                                                                                                                           |
 |-----|-----------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
 | US1 | Viewing Content | User would like to watch the site's contents which include job offers, newsletters, events etc                                                  |
