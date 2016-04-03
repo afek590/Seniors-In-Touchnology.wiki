@@ -16,3 +16,6 @@ Iteration 0 also called Zero Feature Release because it focused in administrativ
 | US3 | Search Content  | As a user, I would like to search relevant content as well as the content will be filtered by the site accordingly to my search properties      |
 | US4 | Edit Content    | As a crew member, I would like to update, add and remove the viewing content                                                                    |
 | US5 | Event Sign-up   | User will be able to sign-up to offered events which published by crew members                                                                  |
+
+## Prototype
+![prototype](https://github.com/afek590/Seniors-In-Touchnology/blob/master/prototype/prototype-v1.0.jpg)
