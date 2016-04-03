@@ -1,5 +1,5 @@
 * [[Home]]
-* [[Inception Planning]]
+* [Inception Planning](https://github.com/afek590/Seniors-In-Touchnology/wiki/Inception---Planning)
 * [[SRS]]
 * [[SDS]]
 * [[Iterations]]
