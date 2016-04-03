@@ -31,4 +31,4 @@ For the product documentation go to [User Manual](https://github.com/afek590/Sen
 
 ## Next Iteration Planning
 Iteration 1 will include US1 & US2.
-You can check the iteration 1 [milestone](https://github.com/afek590/Seniors-In-Touchnology/milestones/Iteration1)
+You can check the iteration 1 [milestone](https://github.com/afek590/Seniors-In-Touchnology/milestones/Iteration1).
