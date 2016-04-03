@@ -17,5 +17,9 @@ Iteration 0 also called Zero Feature Release because it focused in administrativ
 | US4 | Edit Content    | As a crew member, I would like to update, add and remove the viewing content                                                                    |
 | US5 | Event Sign-up   | User will be able to sign-up to offered events which published by crew members                                                                  |
 
+* **Iteration 1** - US1 & US2
+* **Iteration 2** - US4 & US5
+* **Iteration 3** - US3
+
 ## Prototype
 ![prototype](https://github.com/afek590/Seniors-In-Touchnology/blob/master/prototype/prototype-v1.0.jpg)
