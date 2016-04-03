@@ -28,3 +28,7 @@ Iteration 0 also called Zero Feature Release because it focused in administrativ
 ## Product documentation
 For the product documentation go to [User Manual](https://github.com/afek590/Seniors-In-Touchnology/wiki/User-Manual#getting-started) 
 
+
+## Next Iteration Planning
+Iteration 1 will include US1 & US2.
+You can check the iteration 1 [milestone](https://github.com/afek590/Seniors-In-Touchnology/milestones/Iteration1)
