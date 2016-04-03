@@ -1,7 +1,0 @@
-|     | Title           | Story                                                                                                                                           |
-|-----|-----------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
-| US1 | Viewing Content | User would like to watch the site's contents which include job offers, newsletters, events etc                                                  |
-| US2 | Website Use     | As a user who using the website, I would prefer that the website will be convenient and easy to use and the relative content will be accessable |
-| US3 | Search Content  | As a user, I would like to search relevant content as well as the content will be filtered by the site accordingly to my search properties      |
-| US4 | Edit Content    | As a crew member, I would like to update, add and remove the viewing content                                                                    |
-| US5 | Event Sign-up   | User will be able to sign-up to offered events which published by crew members                                                                  |
