@@ -1,5 +1,5 @@
 * [[Home]]
-* [[Inception Planning]]
+* [[Inception-Planning]]
 * [[SRS]]
 * [[SDS]]
 * [[Iterations]]
