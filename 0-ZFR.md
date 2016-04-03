@@ -26,5 +26,5 @@ Iteration 0 also called Zero Feature Release because it focused in administrativ
 
 
 ## Product documentation
-For the product documentation go to [User manuel](https://github.com/afek590/Seniors-In-Touchnology/wiki/User-Manual) 
+For the product documentation go to [User manuel](https://github.com/afek590/Seniors-In-Touchnology/wiki/User-Manual#getting-started) 
 
