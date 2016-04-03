@@ -5,3 +5,4 @@
 * [[Iterations]]
     * [[0-ZFR]]
 * [[Team]]
+* [User Manual](https://github.com/afek590/Seniors-In-Touchnology/wiki/User-Manual)
