@@ -22,7 +22,7 @@ Iteration 0 also called Zero Feature Release because it focused in administrativ
 * **Iteration 3** - US3
 
 ## Prototype
-![prototype](https://github.com/afek590/Seniors-In-Touchnology/blob/master/prototype/prototype-v1.0.jpg)
+![prototype](https://github.com/afek590/Seniors-In-Touchnology/blob/master/design/prototype/prototype-v1.0.jpg)
 
 
 ## Product Documentation
