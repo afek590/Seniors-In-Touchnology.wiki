@@ -38,7 +38,7 @@ We will use Azure cloud computing platform.
 # Sharing Code:
 We will use the GitHub platform to share our source codes and documantation of the project.
 
-## Coding Conventions:
+### [Coding Conventions](https://github.com/afek590/Seniors-In-Touchnology/wiki/Coding-conventions)
 
 ## Main Components:
 (including diagram)
