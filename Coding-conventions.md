@@ -9,5 +9,5 @@
 * When you document a function, keep this pattern - "Function gets X, doing Y, return Z"
 * Constants variables will be wrriten in uppercase only, separated with an underline. (GLOBAL_VAR)
 * Use only jQuery!
-* Assign css and js file in the head section 
+* Assign css and js files in the head section 
  
