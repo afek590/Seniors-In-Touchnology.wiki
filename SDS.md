@@ -27,24 +27,24 @@
 
 # UML Diagrams
 ###Deployment Diagram
-![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/uml/deployment.jpg)
+![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/design/uml/deployment.jpg)
 
 ###Class Diagram
-![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/uml/ClassDiagram.jpg)
+![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/design/uml/ClassDiagram.jpg)
 
 ###Sequence Diagrams
-![add crew](https://github.com/afek590/Seniors-In-Touchnology/blob/master/uml/AddCrew.jpg)
+![add crew](https://github.com/afek590/Seniors-In-Touchnology/blob/master/design/uml/AddCrew.jpg)
 
 ***
 
-![Event](https://github.com/afek590/Seniors-In-Touchnology/blob/master/uml/Event.jpg)
+![Event](https://github.com/afek590/Seniors-In-Touchnology/blob/master/design/uml/Event.jpg)
 
 ***
 
-![Register to event](https://github.com/afek590/Seniors-In-Touchnology/blob/master/uml/RegisterToEvent.jpg)
+![Register to event](https://github.com/afek590/Seniors-In-Touchnology/blob/master/design/uml/RegisterToEvent.jpg)
 
 ###CRC Cards
-![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/uml/CRC.jpg)
+![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/design/uml/CRC.jpg)
 
 ##Persistence
 **The following data will be saved in our database using MongoDB:**
