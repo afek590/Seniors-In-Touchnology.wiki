@@ -10,4 +10,4 @@
 * Constants variables will be wrriten in uppercase only, separated with an underline. (GLOBAL_VAR)
 * Use only jQuery!
 * Assign css and js files in the head section 
- 
+* file names starts with lower case
