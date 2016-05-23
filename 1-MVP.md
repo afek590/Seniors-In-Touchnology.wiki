@@ -1,1 +1,19 @@
-Iteration 1 MVP
+**# Iteration #1 MVP**
+
+## Iteration goals & Main issues
+* Learning and programming the server side
+* Reading & writing data to MLAB DB
+* Creating the basic views' pages
+* Programming using express and mongoose
+
+[Iteration #1 Milestone](https://github.com/afek590/Seniors-In-Touchnology/issues?q=milestone%3AIteration1)
+
+##  Iteration roles
+* Reading & writing data to MLAB DB - all team
+* Creating courses page - Matan - [Issue](https://github.com/afek590/Seniors-In-Touchnology/issues/9)
+* Creating volunteers page - Ori - [Issue](https://github.com/afek590/Seniors-In-Touchnology/issues/8)
+* Creating jobs page - Tal - [Issue](https://github.com/afek590/Seniors-In-Touchnology/issues/7)
+* Creating newletters page - Dorian - [Issue](https://github.com/afek590/Seniors-In-Touchnology/issues/6)
+* Creating index page - all team - [Issue](https://github.com/afek590/Seniors-In-Touchnology/issues/5)
+
+## 
