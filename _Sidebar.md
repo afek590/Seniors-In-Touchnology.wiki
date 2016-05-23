@@ -5,5 +5,6 @@
 * [[Iterations]]
     * [[0-ZFR]]
     * [[1-MVP]]
+    * [[2-CSE]]
 * [[Team]]
 * [User Manual](https://github.com/afek590/Seniors-In-Touchnology/wiki/User-Manual)
