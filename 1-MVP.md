@@ -9,11 +9,20 @@
 [Iteration #1 Milestone](https://github.com/afek590/Seniors-In-Touchnology/issues?q=milestone%3AIteration1)
 
 ##  Iteration roles
-* Reading & writing data to MLAB DB - all team
+* Reading & writing data to MLAB DB - all team - [Issue](https://github.com/afek590/Seniors-In-Touchnology/issues/17)
 * Creating courses page - Matan - [Issue](https://github.com/afek590/Seniors-In-Touchnology/issues/9)
 * Creating volunteers page - Ori - [Issue](https://github.com/afek590/Seniors-In-Touchnology/issues/8)
 * Creating jobs page - Tal - [Issue](https://github.com/afek590/Seniors-In-Touchnology/issues/7)
 * Creating newletters page - Dorian - [Issue](https://github.com/afek590/Seniors-In-Touchnology/issues/6)
 * Creating index page - all team - [Issue](https://github.com/afek590/Seniors-In-Touchnology/issues/5)
 
-## 
+## Testing
+### Writing to the database
+![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/public/images/tests/test1.1.png)
+![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/public/images/tests/test1.2.png)
+![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/public/images/tests/test1.3.png)
+
+### Updating data in the database
+![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/public/images/tests/test2.1.png)
+![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/public/images/tests/test2.2.png)
+![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/public/images/tests/test2.3.png)
