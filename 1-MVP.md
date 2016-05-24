@@ -15,6 +15,7 @@
 * Creating jobs page - Tal - [Issue](https://github.com/afek590/Seniors-In-Touchnology/issues/7)
 * Creating newletters page - Dorian - [Issue](https://github.com/afek590/Seniors-In-Touchnology/issues/6)
 * Creating index page - all team - [Issue](https://github.com/afek590/Seniors-In-Touchnology/issues/5)
+* Creating the admin page - Afek - [Issue](https://github.com/afek590/Seniors-In-Touchnology/issues/19)
 
 ## Testing
 ### Writing to the database
@@ -29,3 +30,4 @@
 
 ### Testing Method
 We are testing our program and the server & client request and resposne by log the data to the console.
+To every function we create we are log to the console that the function has been called and the data which it get and post (if exists)
