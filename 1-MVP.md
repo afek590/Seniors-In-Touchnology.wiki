@@ -26,3 +26,6 @@
 ![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/public/images/tests/test2.1.png)
 ![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/public/images/tests/test2.2.png)
 ![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/public/images/tests/test2.3.png)
+
+### Testing Method
+We are testing our program and the server & client request and resposne by log the data to the console.
