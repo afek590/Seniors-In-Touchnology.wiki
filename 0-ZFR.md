@@ -24,6 +24,8 @@ Iteration 0 also called Zero Feature Release because it focused in administrativ
 ## Prototype
 ![prototype](https://github.com/afek590/Seniors-In-Touchnology/blob/master/design/prototype/prototype-v1.0.jpg)
 
+### Current Prototype Progress: The site structure was created from scratch, We divided the site to seperate sections as the customer asked for.
+
 
 ## Product Documentation
 For the product documentation go to [User Manual](https://github.com/afek590/Seniors-In-Touchnology/wiki/User-Manual#getting-started) 
