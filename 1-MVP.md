@@ -9,13 +9,27 @@
 [Iteration #1 Milestone](https://github.com/afek590/Seniors-In-Touchnology/issues?q=milestone%3AIteration1)
 
 ##  Iteration roles
-* Reading & writing data to MLAB DB - all team - [Issue](https://github.com/afek590/Seniors-In-Touchnology/issues/17)
-* Creating courses page - Matan - [Issue](https://github.com/afek590/Seniors-In-Touchnology/issues/9)
-* Creating volunteers page - Ori - [Issue](https://github.com/afek590/Seniors-In-Touchnology/issues/8)
-* Creating jobs page - Tal - [Issue](https://github.com/afek590/Seniors-In-Touchnology/issues/7)
-* Creating newletters page - Dorian - [Issue](https://github.com/afek590/Seniors-In-Touchnology/issues/6)
-* Creating index page - all team - [Issue](https://github.com/afek590/Seniors-In-Touchnology/issues/5)
-* Creating the admin page - Afek - [Issue](https://github.com/afek590/Seniors-In-Touchnology/issues/19)
+| Role                              | Assign To | Link                                                                 |
+|-----------------------------------|-----------|----------------------------------------------------------------------|
+| Reading & writing data to MLAB DB | All Team  | [Issue](https://github.com/afek590/Seniors-In-Touchnology/issues/17) |
+| Creating courses page             | Matan     | [Issue](https://github.com/afek590/Seniors-In-Touchnology/issues/9)  |
+| Creating volunteers page          | Ori       | [Issue](https://github.com/afek590/Seniors-In-Touchnology/issues/8)  |
+| Creating jobs page                | Tal       | [Issue](https://github.com/afek590/Seniors-In-Touchnology/issues/7)  |
+| Creating newletters page          | Dorian    | [Issue](https://github.com/afek590/Seniors-In-Touchnology/issues/6)  |
+| Creating index page               | All Team  | [Issue](https://github.com/afek590/Seniors-In-Touchnology/issues/5)  |
+| Creating the admin page           | Afek      | [Issue](https://github.com/afek590/Seniors-In-Touchnology/issues/19) |
+
+## Retroprespective
+
+
+## Code Reviews
+| From  | To     | Link                                                                                                      |
+|-------|--------|-----------------------------------------------------------------------------------------------------------|
+| Afek  | Dorian | [Link](https://github.com/afek590/Seniors-In-Touchnology/commit/01207ce5685e768928e693b49a34626d65afcd50) |
+| Afek  | Dorian | [Link](https://github.com/afek590/Seniors-In-Touchnology/commit/6d47113521700b583f28475f25a456b77bc19796) |
+| Ori   | Dorian | [Link](https://github.com/afek590/Seniors-In-Touchnology/commit/7095d4d59d0991ff028974f9d1c36b2da907e523) |
+| Afek  | Tal    | [Link](https://github.com/afek590/Seniors-In-Touchnology/commit/c0c340654454a6c6fcbb746cd42c6ee32f5bff8a) |
+| Matan | Dorian | [Link](https://github.com/afek590/Seniors-In-Touchnology/commit/255d1a3fa02bee91822de96ccece9fe6bd82a773) |
 
 ## Testing
 ### Writing to the database
