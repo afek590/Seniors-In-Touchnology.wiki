@@ -20,7 +20,8 @@
 | Creating the admin page           | Afek      | [Issue](https://github.com/afek590/Seniors-In-Touchnology/issues/19) |
 
 ## Retroprespective
-
+We had wrong time estimation of some issues, for example the Google API, which required us to learn and explore more about external API's and how to combine it in our web applcation. Therefore we transfered this specific issue to iteration 2.
+We learned to be more specific about 'What we need to do in a issue' to have a better estimation about the time it should take us.
 
 ## Code Reviews
 | From  | To     | Link                                                                                                      |
