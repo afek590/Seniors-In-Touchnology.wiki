@@ -31,3 +31,6 @@
 ### Testing Method
 We are testing our program and the server & client request and resposne by log the data to the console.
 To every function we create we are log to the console that the function has been called and the data which it get and post (if exists)
+
+### Next Iteration Planning
+[Iteration 2](https://github.com/afek590/Seniors-In-Touchnology/milestones/Iteration%202)
