@@ -31,20 +31,20 @@ To the next iteration we will pay attention to divide the issues equally between
 
 ## Testing
 ### Google login test
-![](Seniors-In-Touchnology/public/images/tests/test3.1.png)
-![](Seniors-In-Touchnology/public/images/tests/test3.2.png)
+![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/public/images/tests/test3.1.png)
+![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/public/images/tests/test3.2.png)
 
 ## Display content to client side
-![](Seniors-In-Touchnology/public/images/tests/test4.1.png)
-![](Seniors-In-Touchnology/public/images/tests/test4.2.png)
+![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/public/images/tests/test4.1.png)
+![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/public/images/tests/test4.2.png)
 
 ## Edit existent content
-![](Seniors-In-Touchnology/public/images/tests/test5.1.png)
+![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/public/images/tests/test5.1.png)
 
 ## Event sign-up (via e-mail)
-![](Seniors-In-Touchnology/public/images/tests/test6.1.png)
-![](Seniors-In-Touchnology/public/images/tests/test6.2.png)
-![](Seniors-In-Touchnology/public/images/tests/test6.3.png)
+![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/public/images/tests/test6.1.png)
+![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/public/images/tests/test6.2.png)
+![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/public/images/tests/test6.3.png)
 
 ## Testing Method
 We are testing our program and the server & client request and resposne by log the data to the console. To every function we create we are log to the console that the function has been called and the data which it get and post (if exists)
