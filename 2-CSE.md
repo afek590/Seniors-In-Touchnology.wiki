@@ -17,7 +17,7 @@
 | Event sign-up             | Tal & Dorian     | [Issue](https://github.com/afek590/Seniors-In-Touchnology/issues/14)  |
 | Simpify website use          | Matan       | [Issue](https://github.com/afek590/Seniors-In-Touchnology/issues/13)  |
 | Display mlab content                | Ori       | [Issue](https://github.com/afek590/Seniors-In-Touchnology/issues/12)  |
-| Google acount service API          | Afek    | [Issue](https://github.com/afek590/Seniors-In-Touchnology/issues/10)  |
+| Google account service API          | Afek    | [Issue](https://github.com/afek590/Seniors-In-Touchnology/issues/10)  |
 
 
 ## Retroprespective
