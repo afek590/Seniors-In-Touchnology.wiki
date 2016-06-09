@@ -27,8 +27,14 @@ To the next iteration we will pay attention to divide the issues equally between
 
 
 ## Code Reviews
-
-
+| From  | To     | Link                                                                                                      |
+|-------|--------|-----------------------------------------------------------------------------------------------------------|
+| Dorian  | Ori | [Link](https://github.com/afek590/Seniors-In-Touchnology/commit/5976b6eedf8a91ca1e6155edd01de1ba894551ae) |
+| Afek  | Ori | [Link](https://github.com/afek590/Seniors-In-Touchnology/commit/0ccef1bd47b459eb5d3fc431fc6c58f9fbccbc2d) |
+| Afek   | Dorian | [Link](https://github.com/afek590/Seniors-In-Touchnology/commit/6583e01fd8100b8fd5300e291e4e0814685d21ed) |
+| Afek  | Dorian    | [Link](https://github.com/afek590/Seniors-In-Touchnology/commit/6c496ca912157ea404f7e583d24d988983e721ec) |
+| Dorian | Afek | [Link](https://github.com/afek590/Seniors-In-Touchnology/commit/64b975d60245a5ad6288c4fec50768ffd334a1e1) |
+| Afek | Dorian | [Link](https://github.com/afek590/Seniors-In-Touchnology/commit/e31f797cd914e74260c2c83e8fd8b919f22de568) |
 ## Testing
 ### 1. Google login test
 ![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/public/images/tests/test3.1.png)
