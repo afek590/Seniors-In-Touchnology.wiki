@@ -30,18 +30,18 @@ To the next iteration we will pay attention to divide the issues equally between
 
 
 ## Testing
-1. ### Google login test
+### 1. Google login test
 ![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/public/images/tests/test3.1.png)
 ![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/public/images/tests/test3.2.png)
 
-2. ### Display content to client side
+### 2. Display content to client side
 ![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/public/images/tests/test4.1.png)
 ![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/public/images/tests/test4.2.png)
 
-3. ### Edit existent content
+### 3. Edit existent content
 ![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/public/images/tests/test5.1.png)
 
-4. ### Event sign-up (via e-mail)
+### 4. Event sign-up (via e-mail)
 ![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/public/images/tests/test6.1.png)
 ![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/public/images/tests/test6.2.png)
 ![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/public/images/tests/test6.3.png)
