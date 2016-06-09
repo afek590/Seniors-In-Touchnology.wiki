@@ -18,3 +18,24 @@
 | Simpify website use          | Matan       | [Issue](https://github.com/afek590/Seniors-In-Touchnology/issues/13)  |
 | Display mlab content                | Ori       | [Issue](https://github.com/afek590/Seniors-In-Touchnology/issues/12)  |
 | Google acount service API          | Afek    | [Issue](https://github.com/afek590/Seniors-In-Touchnology/issues/10)  |
+
+
+## Retroprespective
+After the [Iteration 1](https://github.com/afek590/Seniors-In-Touchnology/wiki/1-MVP) conclusions, we emphasize to have a realistic time estimation.
+About every issue we had in this iteration, we analyzed in depth the issue's requirements. Therefore we succeded to have a good time estimation and to have a good progress output.
+To the next iteration we will pay attention to divide the issues equally between all the crew members, to have the best progress we can achieve.
+
+
+## Code Reviews
+
+
+## Testing
+
+
+## Testing Method
+We are testing our program and the server & client request and resposne by log the data to the console. To every function we create we are log to the console that the function has been called and the data which it get and post (if exists)
+In addition, we tested the google api by trying to login to the management panel with a google acount which is not defined as a crew member.
+
+
+## Next Iteration Planning
+[Iteration 3]()
