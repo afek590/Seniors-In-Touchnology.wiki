@@ -30,3 +30,19 @@ In addition, We more emphasized the significance of reviews between the team mem
 | Ori | Afek | [Link](https://github.com/afek590/Seniors-In-Touchnology/commit/ae92c6a25ebf149f7a6a8b6bbb53573ca01065bb) |
 | Afek | Dorian | [Link](https://github.com/afek590/Seniors-In-Touchnology/commit/e004f96a8839e2755f557f801682f12daf9f789e) |
 | Ori | Dorian | [Link](https://github.com/afek590/Seniors-In-Touchnology/commit/e004f96a8839e2755f557f801682f12daf9f789e) 
+
+
+## Testing & Outcome Summary
+### 1. Main Page Design
+![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/public/images/tests/test7.1.png)
+
+### 2. Courses In Client Side Interface
+![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/public/images/tests/test8.1.png)
+![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/public/images/tests/test8.2.png)
+
+### 3. Management Panel Design
+![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/public/images/tests/test9.1.png)
+
+### 4. Courses In Admin Side Interface
+![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/public/images/tests/test10.1.png)
+![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/public/images/tests/test10.2.png)
