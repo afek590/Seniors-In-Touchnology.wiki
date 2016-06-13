@@ -28,8 +28,5 @@ In addition, We more emphasized the significance of reviews between the team mem
 | Dorian  | Ori | [Link](https://github.com/afek590/Seniors-In-Touchnology/commit/5976b6eedf8a91ca1e6155edd01de1ba894551ae) |
 | Afek  | Ori | [Link](https://github.com/afek590/Seniors-In-Touchnology/commit/0ccef1bd47b459eb5d3fc431fc6c58f9fbccbc2d) |
 | Ori | Afek | [Link](https://github.com/afek590/Seniors-In-Touchnology/commit/ae92c6a25ebf149f7a6a8b6bbb53573ca01065bb) |
-|
 | Afek | Dorian | [Link](https://github.com/afek590/Seniors-In-Touchnology/commit/e004f96a8839e2755f557f801682f12daf9f789e) |
-| Ori | Dorian | [Link](https://github.com/afek590/Seniors-In-Touchnology/commit/e004f96a8839e2755f557f801682f12daf9f789e) |
-| Ori | Afek | [Link](https://github.com/afek590/Seniors-In-Touchnology/commit/ae92c6a25ebf149f7a6a8b6bbb53573ca01065bb) |
-|
+| Ori | Dorian | [Link](https://github.com/afek590/Seniors-In-Touchnology/commit/e004f96a8839e2755f557f801682f12daf9f789e) 
