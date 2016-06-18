@@ -25,4 +25,9 @@ The whole progress taught us which elements in the project's stages were the mos
 * The challenges and risks that we had to deal with along the project is to expose and learn new features and use them in real time. (e.g NodeJS, Google API)
 
 
+##Wiki updates
+
+* [User Manual](https://github.com/afek590/Seniors-In-Touchnology/wiki/User-Manual)
+
+
 ###[Final Presentation](https://github.com/afek590/Seniors-In-Touchnology/blob/master/design/Final%20Presentation/FinalPresentationSIT.pptx)
