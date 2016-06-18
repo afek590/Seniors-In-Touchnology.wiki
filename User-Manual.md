@@ -1,7 +1,7 @@
 # User Manual
 ##Main Points
 * [Getting Started](#getting-started)
-* [Users](#Users)
+* [Users](#users)
 * [Management Panel](#management-panel)
 * [Troubleshooting](#troubleshooting)
 
@@ -13,9 +13,7 @@ This web application contain main page which divided to categories (newsletters,
 ![](https://github.com/afek590/Seniors-In-Touchnology/blob/master/design/Final%20Presentation/SITsite.png)
 
 
-
 ##Users
-
 The user able to choose category by clicking on one of the option(newsletters, job-offers, volunteer
  and courses), in volunteer and courses panels he will be able to sign-up by clicking on "register here" button and fill in forms documents , just put attentions that when sign-up you must fill some of the fields,if not you will get error message.
 All the pages contains information about the the specific topic in a list. For more information about 
