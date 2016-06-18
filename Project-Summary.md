@@ -5,6 +5,10 @@ We started the project as couple of friends, each one wants to do the best site 
 As the project moves on, we understood more the importance of a crew member that can gives you his own point of view on many aspects. That helps to think about better solutions to problems that occured during the project. We are finishing this project with the feeling we accomplished our mission, we are more familiar with modern website application (client-serve) than before, and we finished the project more united than before.  
 
 ##Development process
+In general, the website's development process accomplished its goal.
+In each iteration we learned how to efficient and maximize our production in the iteration, by reasoning from the previouses iterations.
+For example, In the [ZFR Iteration](https://github.com/afek590/Seniors-In-Touchnology/wiki/0-ZFR) we had a bad time estimation about the iteration's issues and tasks. Therefore in the next iteration, in the iteration planning, we dedicated more time and effort to estimate the issue's time of work.
+After all, we succeded to reach our goal in the project and we created the website with all the aspects we planned.
 
 ##Difficulties and coping
 
