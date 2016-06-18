@@ -9,3 +9,4 @@
     * [[3-DUI]]
 * [[Team]]
 * [User Manual](https://github.com/afek590/Seniors-In-Touchnology/wiki/User-Manual)
+* [[Project Summary]]
