@@ -13,6 +13,7 @@ After all, we succeded to reach our goal in the project and we created the websi
 
 ##Project reflection
 The whole progress taught us which elements in the project's stages were the most meaningfull to us in our work.
+
 1. Requirements - at the first stages of a project, the project's members should meet with the client and highly attention to the client's requirement. To make a good project first of all it have to meet the client's requirement otherwise, as good as the project could be, it will not be usable. Therefore, it's highly important to make sure that you understood well all of the requirement of the client detailed.
 
 2. Implementation - to make a high quality project, after the had a good knowledge about the client's requirements, we need to implement our product on the best shape, using all the knowledge and up to date aspects in the field. In our case it would be the client-server programming method and NodeJS platform.
