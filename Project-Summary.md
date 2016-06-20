@@ -30,4 +30,4 @@ The whole progress taught us which elements in the project's stages were the mos
 * [User Manual](https://github.com/afek590/Seniors-In-Touchnology/wiki/User-Manual)
 
 
-###[Final Presentation](https://github.com/afek590/Seniors-In-Touchnology/blob/master/design/Final%20Presentation/FinalPresentationSIT.pptx)
+###[Final Presentation](https://github.com/afek590/Seniors-In-Touchnology/blob/master/design/Final%20Presentation/FinalPresentation.pptx)
